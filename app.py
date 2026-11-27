@@ -62,6 +62,7 @@ materials = {
         "ultimate": 220,
         "E": 110000
     },
+}
     
      
 
