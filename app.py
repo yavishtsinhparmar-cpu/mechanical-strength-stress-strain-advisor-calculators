@@ -61,7 +61,7 @@ materials = {
         "yield": 70,
         "ultimate": 220,
         "E": 110000
-    }
+    },
     
      
 
